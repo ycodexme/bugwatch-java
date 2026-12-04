@@ -12,7 +12,7 @@ import java.util.concurrent.*;
  * Official Java SDK for Bugwatch error tracking. Zero dependencies (JDK 11+).
  *
  * <pre>
- * Bugwatch.init("https://bw-KEY@bugwatch-api.loadmindx.com/api/22",
+ * Bugwatch.init("https://bw-KEY@bugwatch-api.querymindx.tech/api/22",
  *               "production", "1.0.0");
  * try {
  *     risky();

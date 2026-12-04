@@ -32,11 +32,11 @@ public class BugwatchTest {
     }
 
     void parsesValidDsn() {
-        BugwatchDsn d = BugwatchDsn.parse("https://bw-abc123@bugwatch-api.loadmindx.com/api/22", false);
+        BugwatchDsn d = BugwatchDsn.parse("https://bw-abc123@bugwatch-api.querymindx.tech/api/22", false);
         assertEquals("bw-abc123", d.publicKey());
-        assertEquals("https://bugwatch-api.loadmindx.com", d.baseUrl());
+        assertEquals("https://bugwatch-api.querymindx.tech", d.baseUrl());
         assertEquals("22", d.projectId());
-        assertEquals("https://bugwatch-api.loadmindx.com/api/22/store/", d.storeUrl());
+        assertEquals("https://bugwatch-api.querymindx.tech/api/22/store/", d.storeUrl());
     }
 
     void rejectsHttpByDefault() {

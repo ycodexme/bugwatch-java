@@ -18,7 +18,7 @@ Official Java SDK for Bugwatch error tracking. Zero dependencies — JDK 11+.
 import com.roomylabs.bugwatch.Bugwatch;
 
 Bugwatch.init(
-    "https://bw-YOUR_KEY@bugwatch-api.loadmindx.com/api/22",
+    "https://bw-YOUR_KEY@bugwatch-api.querymindx.tech/api/22",
     "production", "1.0.0"
 );
 
